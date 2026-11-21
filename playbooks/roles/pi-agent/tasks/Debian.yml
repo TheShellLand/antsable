@@ -24,7 +24,8 @@
 - name: copy models.json
   shell: |
     cd pi-agent
-    git pull 
+    git pull
     mkdir -p $HOME/.pi/agent
+    python generate_models_config.py
     cp -v models.json $HOME/.pi/agent/models.json
   changed_when: false

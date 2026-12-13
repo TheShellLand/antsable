@@ -1,6 +1,4 @@
 ---
 - hosts: all
-  tasks:
-
-  - name: Install ping
-    apt: update_cache=yes name=iputils-ping state=latest
+  roles:
+    - ping

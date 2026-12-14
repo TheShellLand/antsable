@@ -1,17 +1,12 @@
 # AGENTS.md
 
-## Commit messages
+## Repository Overview
 
-When asked to create a commit, inspect `git diff` and write a descriptive message based on the actual changes.
-Use the Ansible role name as the scope; otherwise, choose the best-fitting scope for the changes.
+This repository provides a comprehensive set of automation tools for system administration and infrastructure management. For a complete summary, please refer to **README.md**.
 
-Use this format for every commit (angle brackets indicate placeholders and are not literal):
+# Git Tasks
 
-```text
-[role name or best-fitting scope] Descriptive primary action/sentence
-
-A detailed paragraph explaining exactly what changed and why
-```
+- create a descriptive git commit using git diff (including a [component] prefix depending on what code was changed).
 
 # Procedural Integrity for skills
 

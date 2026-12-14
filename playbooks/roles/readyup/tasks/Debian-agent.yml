@@ -11,6 +11,10 @@
   block:
     - include_role: name=docker
     - include_role: name=sqlite3-vec
+    - include_role: name=ping
+    - include_role: name=vim
+    - include_role: name=tmux
+    - include_role: name=git
   when: AGENT
 
 - name: PLAYWRIGHT

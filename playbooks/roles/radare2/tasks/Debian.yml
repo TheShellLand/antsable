@@ -1,6 +1,14 @@
 ---
+- name: Install software-properties-common for add-apt-repository
+  ansible.builtin.apt:
+    name: software-properties-common
+    state: present
+    update_cache: true
+  become: yes
+  changed_when: false
+
 - name: needs to enable universe repository
-  shell: add-apt-repository universe
+  shell: add-apt-repository -y universe
   become: yes
   changed_when: false
 

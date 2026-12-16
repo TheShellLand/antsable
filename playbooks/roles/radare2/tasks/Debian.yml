@@ -1,3 +1,8 @@
 ---
+- name: needs to enable universe repository
+  shell: add-apt-repository universe
+  become: yes
+  changed_when: false
+
 - include_role:
     name: apt-installer

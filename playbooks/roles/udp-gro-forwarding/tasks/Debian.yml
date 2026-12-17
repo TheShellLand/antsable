@@ -1,38 +1,47 @@
 ---
-- name: udp throughput optimization
+- name: Ensure /usr/local/bin exists and is writable
+  file:
+    path: /usr/local/bin
+    state: directory
+    mode: '0755'
+    owner: root
+    group: root
+  become: yes
+
+- name: Create UDP optimization script
+  copy:
+    dest: /usr/local/bin/optimize_udp.sh
+    content: |
+      #!/bin/bash
+      NETDEV=$(ip -o route get 8.8.8.8 | cut -f 5 -d " ")
+      if [ -n "$NETDEV" ]; then
+        ethtool -K $NETDEV rx-udp-gro-forwarding on rx-gro-list off
+      fi
+    mode: '0755'
+  become: yes
+
+- name: Create systemd service for UDP optimization
+  copy:
+    dest: /etc/systemd/system/udp-optimization.service
+    content: |
+      [Unit]
+      Description=Optimize network for UDP throughput (GRO)
+      After=network-online.target
+      Wants=network-online.target
+
+      [Service]
+      Type=oneshot
+      ExecStart=/usr/local/bin/optimize_udp.sh
+      RemainAfterExit=yes
+
+      [Install]
+      WantedBy=multi-user.target
+  become: yes
+
+- name: Reload systemd and enable the service
   shell: |
-    NETDEV=$(ip -o route get 8.8.8.8 | cut -f 5 -d " ")
-    ethtool -K $NETDEV rx-udp-gro-forwarding on rx-gro-list off
+    systemctl daemon-reload
+    systemctl enable udp-optimization.service
+    systemctl start udp-optimization.service
   become: yes
-  changed_when: false
-
-- name: clone antsable
-  git:
-    repo: https://github.com/TheShellLand/antsable.git
-    dest: "antsable"
-  changed_when: false
-
-- name: check exists
-  stat:
-    path: "antsable/playbooks/udp-gro-forwarding.yml"
-  register: file
-  changed_when: false
-
-- name: install ansible
-  shell: bash antsable/install-ansible.sh
-  become: yes
-  changed_when: false
-
-- name: enable cron on reboot
-  ansible.builtin.cron:
-    name: "enable udp throughput optimization on reboot"
-    special_time: reboot
-    job: "bash antsable/ansible-local.sh playbooks/udp-gro-forwarding.yml -v > udp-gro-forwarding 2>&1"
-  changed_when: false
-
-- name: enable cron on hourly
-  ansible.builtin.cron:
-    name: "enable udp throughput optimization hourly"
-    special_time: hourly
-    job: "bash antsable/ansible-local.sh playbooks/udp-gro-forwarding.yml -v > udp-gro-forwarding 2>&1"
   changed_when: false

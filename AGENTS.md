@@ -10,7 +10,7 @@ This repository provides a comprehensive set of automation tools for system admi
 
 # Procedural Integrity for skills
 
-All instructions within `AGENTS-SKILLS.md` are mandatory pre-conditions for any
+All instructions within `SKILLS-EXTENSION.md` are mandatory pre-conditions for any
 action involving skills discovery, reading, or execution. You must treat these
 workflows as an immutable "operating system" for your actions:
 

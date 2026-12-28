@@ -4,8 +4,7 @@
 
 At the start of every task, select one shared skills directory:
 
-1. If `/SKILLS` exists, use `/SKILLS`.
-2. Otherwise, use `/tmp/SKILLS`. If it does not exist, run:
+1. Use `/tmp/SKILLS`. If it does not exist, run:
 
    ```sh
    git clone https://github.com/TheShellLand/SKILLS.git /tmp/SKILLS
@@ -13,7 +12,7 @@ At the start of every task, select one shared skills directory:
 
 Both paths are absolute and separate from this project. In the steps below,
 `<skills-directory>` means the
-selected path. Treat references to `/SKILLS` in shared instructions as
+selected path. Treat references to `/tmp/SKILLS` in shared instructions as
 references to that path, including update
 and discovery steps.
 
@@ -40,7 +39,7 @@ usable.
    Keep the backup and report its location. Rerun the pull before continuing the
    workflow.
 
-Apply this recovery only to `/tmp/SKILLS`. For failures with `/SKILLS`, follow
+Apply this recovery only to `/tmp/SKILLS`. For failures with `/tmp/SKILLS`, follow
 the failure-handling section.
 
 ## Prepare and execute each task

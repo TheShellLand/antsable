@@ -1,5 +1,7 @@
 # neo4j
 
+Runs Neo4j in Docker.
+
 Package: `neo4j`
 
 ## Tasks

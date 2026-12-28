@@ -1,5 +1,7 @@
 # firewalld-restart
 
+Restarts firewalld.
+
 ## Tasks
 
 - Restart firewalld

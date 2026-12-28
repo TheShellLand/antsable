@@ -1,5 +1,7 @@
 # macos-public-beta
 
+Installs the macOS Public Beta Access Utility.
+
 ## Defaults
 
 - `mac_dmg`: `macOSPublicBetaAccessUtility.dmg`

@@ -1,5 +1,7 @@
 # playwright
 
+Installs Playwright with pip.
+
 ## Platforms
 
 - Debian

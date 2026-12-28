@@ -1,5 +1,7 @@
 # gpg2
 
+Installs GnuPG 2.
+
 Package: `gpg2`
 
 ## Platforms

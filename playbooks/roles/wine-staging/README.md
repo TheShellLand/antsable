@@ -1,5 +1,7 @@
 # wine-staging
 
+Installs Wine staging.
+
 Package: `wine-staging`
 
 ## Tasks

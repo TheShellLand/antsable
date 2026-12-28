@@ -1,5 +1,7 @@
 # ollama
 
+Installs Ollama.
+
 Package: `ollama`
 
 ## Platforms

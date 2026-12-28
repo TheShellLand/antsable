@@ -1,5 +1,7 @@
 # crontab-list
 
+Lists the crontab for the user and for root.
+
 ## Tasks
 
 - list crontab

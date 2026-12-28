@@ -1,5 +1,7 @@
 # udp-gro-forwarding
 
+Turns on UDP GRO forwarding. Adds a systemd service to keep it on.
+
 ## Tasks
 
 - Ensure /usr/local/bin exists and is writable

@@ -1,5 +1,7 @@
 # iptables-rule-drop-all
 
+Adds iptables rules to drop all other traffic.
+
 ## Tasks
 
 - configure iptables v4

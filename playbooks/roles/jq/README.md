@@ -1,5 +1,7 @@
 # jq
 
+Installs jq, a JSON tool.
+
 Package: `jq`
 
 ## Platforms

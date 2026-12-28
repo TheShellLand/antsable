@@ -1,5 +1,7 @@
 # sudo-check
 
+Checks that sudo works.
+
 Package: `sudo`
 
 ## Tasks

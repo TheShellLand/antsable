@@ -1,5 +1,7 @@
 # wait_for_connection
 
+Waits until the host is reachable.
+
 ## Usage
 
 ```shell

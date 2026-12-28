@@ -1,5 +1,7 @@
 # python310
 
+Installs Python 3.10 and pip.
+
 Package: `python@3.10`
 
 ## Tasks

@@ -1,5 +1,7 @@
 # aws-cli
 
+Installs AWS CLI v2.
+
 Package: `awscli`
 
 ## Tasks

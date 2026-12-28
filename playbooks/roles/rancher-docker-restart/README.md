@@ -1,5 +1,7 @@
 # rancher-docker-restart
 
+Restarts the Rancher Docker container.
+
 ## Tasks
 
 - Delete {{ RANCHER_SERVER }}_old

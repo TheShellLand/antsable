@@ -1,5 +1,7 @@
 # deluge
 
+Installs Deluge, a BitTorrent client.
+
 Package: `deluge`
 
 ## Platforms

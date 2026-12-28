@@ -1,5 +1,7 @@
 # gaming
 
+Sets up a gaming machine. Installs Steam, Wine and graphics drivers.
+
 ## Platforms
 
 - MacOSX

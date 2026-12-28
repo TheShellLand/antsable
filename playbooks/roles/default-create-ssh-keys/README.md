@@ -1,5 +1,7 @@
 # default-create-ssh-keys
 
+Makes an SSH key pair on the controller. Adds the public key to the host.
+
 ## Tasks
 
 - Ensure .ssh directory exists for the remote user

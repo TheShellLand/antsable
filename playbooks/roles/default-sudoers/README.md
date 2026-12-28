@@ -1,5 +1,7 @@
 # default-sudoers
 
+Gives the user passwordless sudo.
+
 ## Tasks
 
 - Allow user to run any commands - {{ ansible_facts['user_id'] }}

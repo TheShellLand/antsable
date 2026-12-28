@@ -1,5 +1,7 @@
 # crontab-reboot-sshreverseproxy
 
+Clones the exo repo. Adds a reboot cron job that starts an SSH reverse proxy.
+
 ## Tasks
 
 - clone exo

@@ -1,5 +1,7 @@
 # tailscale
 
+Installs Tailscale.
+
 Package: `tailscale`
 
 ## Tasks

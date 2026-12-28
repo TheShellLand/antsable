@@ -1,5 +1,7 @@
 # default-vnc
 
+Sets VNC desktop defaults. Turns off screen blanking and sets the DPI.
+
 ## Platforms
 
 - Debian

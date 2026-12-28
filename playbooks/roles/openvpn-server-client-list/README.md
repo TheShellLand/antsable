@@ -1,5 +1,7 @@
 # openvpn-server-client-list
 
+Lists OpenVPN clients.
+
 ## Tasks
 
 - list clients

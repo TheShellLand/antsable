@@ -1,5 +1,7 @@
 # tailscale-stop
 
+Stops and disables tailscaled.
+
 Package: `tailscale`
 
 ## Tasks

@@ -1,5 +1,7 @@
 # firewalld-disable
 
+Stops firewalld.
+
 ## Tasks
 
 - Stop firewalld

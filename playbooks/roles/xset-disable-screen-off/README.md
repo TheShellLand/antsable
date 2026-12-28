@@ -1,5 +1,7 @@
 # xset-disable-screen-off
 
+Turns off screen blanking and power saving in X.
+
 ## Tasks
 
 - disable screen saver blanking

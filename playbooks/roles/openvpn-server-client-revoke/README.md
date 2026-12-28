@@ -1,5 +1,7 @@
 # openvpn-server-client-revoke
 
+Revokes an OpenVPN client.
+
 ## Tasks
 
 - check for existing client

@@ -1,5 +1,7 @@
 # nftables-start
 
+Starts nftables.
+
 ## Tasks
 
 - Start nftables

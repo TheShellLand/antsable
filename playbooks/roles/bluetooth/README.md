@@ -1,5 +1,7 @@
 # bluetooth
 
+Starts the Bluetooth service.
+
 ## Tasks
 
 - Start bluetooth

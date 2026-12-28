@@ -1,5 +1,7 @@
 # dolphin
 
+Installs Dolphin, a GameCube and Wii emulator.
+
 Package: `dolphin`
 
 ## Platforms

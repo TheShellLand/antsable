@@ -1,5 +1,7 @@
 # openvpn-server-client-generate
 
+Makes a new OpenVPN client config. Fetches it to the controller.
+
 ## Tasks
 
 - check for existing client

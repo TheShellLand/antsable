@@ -1,5 +1,7 @@
 # resolvconf
 
+Starts resolvconf.
+
 ## Tasks
 
 - check /etc/resolv.conf

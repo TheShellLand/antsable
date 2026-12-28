@@ -1,5 +1,7 @@
 # iptables-reset-counters
 
+Resets iptables packet and byte counters.
+
 ## Tasks
 
 - configure iptables v4

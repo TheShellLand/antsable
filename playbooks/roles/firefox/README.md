@@ -1,5 +1,7 @@
 # firefox
 
+Installs Firefox.
+
 Package: `firefox`
 
 ## Platforms

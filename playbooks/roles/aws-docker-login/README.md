@@ -1,5 +1,7 @@
 # aws-docker-login
 
+Logs Docker in to AWS ECR. Then pulls an image.
+
 ## Tasks
 
 - aws login

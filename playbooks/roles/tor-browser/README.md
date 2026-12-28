@@ -1,5 +1,7 @@
 # tor-browser
 
+Installs Tor Browser.
+
 Package: `tor-browser`
 
 ## Platforms

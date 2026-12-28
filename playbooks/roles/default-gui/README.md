@@ -1,5 +1,7 @@
 # default-gui
 
+Sets desktop defaults. Turns off screen blanking and sets the DPI.
+
 ## Platforms
 
 - Debian

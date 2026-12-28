@@ -1,5 +1,7 @@
 # gthumb
 
+Installs gThumb, an image viewer.
+
 Package: `gthumb`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # PlayOnMac ansible install
 
+Installs PlayOnMac.
+
 https://www.playonmac.com
 
 Uses brew to install PlayOnMac

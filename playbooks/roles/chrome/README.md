@@ -1,5 +1,7 @@
 # chrome
 
+Installs Google Chrome.
+
 Package: `google-chrome`
 
 ## Tasks

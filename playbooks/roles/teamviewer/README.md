@@ -1,5 +1,7 @@
 # teamviewer
 
+Installs TeamViewer.
+
 Package: `teamviewer`
 
 ## Platforms

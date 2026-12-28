@@ -1,5 +1,7 @@
 # gpg
 
+Installs GnuPG.
+
 Package: `gnupg`
 
 ## Platforms

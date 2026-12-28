@@ -1,5 +1,7 @@
 # keepassxc
 
+Installs KeePassXC, a password manager.
+
 Package: `keepassxc`
 
 ## Tasks

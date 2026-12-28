@@ -1,5 +1,7 @@
 # add-apt-repository
 
+Installs `software-properties-common`. This provides `add-apt-repository`.
+
 Package: `software-properties-common`
 
 ## Platforms

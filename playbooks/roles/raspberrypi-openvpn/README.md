@@ -1,5 +1,7 @@
 # raspberrypi-openvpn
 
+Installs the OpenVPN connector on a Raspberry Pi.
+
 ## Tasks
 
 - download

@@ -1,5 +1,7 @@
 # iptables-rule-accept-openvpn
 
+Adds iptables rules to allow OpenVPN.
+
 ## Tasks
 
 - configure iptables v4

@@ -1,5 +1,7 @@
 # pinentry-mac
 
+Installs pinentry-mac. It lets GPG ask for passphrases on macOS.
+
 Package: `pinentry-mac`
 
 ## Platforms

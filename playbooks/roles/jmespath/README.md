@@ -1,5 +1,7 @@
 # jmespath
 
+Installs the jmespath Python package.
+
 ## Uses roles
 
 - `pip-installer`

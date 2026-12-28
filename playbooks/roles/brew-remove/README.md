@@ -1,5 +1,7 @@
 # brew-remove
 
+Removes `package` with Homebrew.
+
 ## Tasks
 
 - {{ BREW }} remove {{ package }}

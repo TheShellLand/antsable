@@ -1,5 +1,7 @@
 # wine-devel
 
+Installs Wine devel.
+
 Package: `wine-devel`
 
 ## Tasks

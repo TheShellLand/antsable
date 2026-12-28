@@ -1,5 +1,7 @@
 # docker-enable-service
 
+Starts and enables the Docker service.
+
 ## Usage
 
 ```shell

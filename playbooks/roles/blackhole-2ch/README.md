@@ -1,5 +1,7 @@
 # blackhole-2ch
 
+Installs BlackHole 2ch, a virtual audio driver for macOS.
+
 Package: `blackhole-2ch`
 
 ## Platforms

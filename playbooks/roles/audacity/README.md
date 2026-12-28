@@ -1,5 +1,7 @@
 # audacity
 
+Installs Audacity, an audio editor.
+
 Package: `audacity`
 
 ## Platforms

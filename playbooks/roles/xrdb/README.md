@@ -1,5 +1,7 @@
 # xrdb
 
+Sets the X display DPI to 140.
+
 ## Tasks
 
 - set dpi to 140

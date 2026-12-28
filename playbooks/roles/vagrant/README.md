@@ -1,5 +1,7 @@
 # vagrant
 
+Installs Vagrant.
+
 Package: `vagrant`
 
 ## Platforms

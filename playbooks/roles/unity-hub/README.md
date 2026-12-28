@@ -1,5 +1,7 @@
 # unity-hub
 
+Installs Unity Hub.
+
 Package: `unity-hub`
 
 ## Platforms

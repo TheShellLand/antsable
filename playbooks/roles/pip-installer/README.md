@@ -1,5 +1,7 @@
 # pip-installer
 
+Helper role. Installs Python packages with pip.
+
 ## Tasks
 
 - python3 -m pip install -U pip --break-system-packages

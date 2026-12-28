@@ -1,5 +1,7 @@
 # crontab
 
+Installs cron. Falls back to the `cron` package on Debian.
+
 Package: `crontab`
 
 ## Tasks

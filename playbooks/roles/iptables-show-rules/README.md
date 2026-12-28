@@ -1,5 +1,7 @@
 # iptables-show-rules
 
+Shows the saved iptables rules.
+
 ## Tasks
 
 - show v6 rules

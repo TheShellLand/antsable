@@ -1,5 +1,7 @@
 # bison
 
+Installs GNU Bison, a parser generator.
+
 Package: `bison`
 
 ## Platforms

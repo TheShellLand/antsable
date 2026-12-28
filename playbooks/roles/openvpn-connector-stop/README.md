@@ -1,5 +1,7 @@
 # openvpn-connector-stop
 
+Stops the OpenVPN CloudConnexa session.
+
 ## Tasks
 
 - stop openvpn3-session@CloudConnexa.service

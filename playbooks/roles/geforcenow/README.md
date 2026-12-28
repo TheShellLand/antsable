@@ -1,5 +1,7 @@
 # geforcenow
 
+Installs NVIDIA GeForce NOW.
+
 Package: `nvidia-geforce-now`
 
 ## Platforms

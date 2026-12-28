@@ -1,5 +1,7 @@
 # mas-installer
 
+Helper role. Installs an app from the Mac App Store.
+
 ## Tasks
 
 - mas search {{ MAS_PACKAGE }}

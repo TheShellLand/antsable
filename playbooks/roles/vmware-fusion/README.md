@@ -1,5 +1,7 @@
 # vmware-fusion
 
+Installs VMware Fusion.
+
 Package: `vmware-fusion`
 
 ## Platforms

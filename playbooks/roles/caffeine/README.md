@@ -1,5 +1,7 @@
 # caffeine
 
+Installs Caffeine. It keeps the computer awake.
+
 Package: `caffeine`
 
 ## Platforms

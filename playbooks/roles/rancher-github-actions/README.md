@@ -1,5 +1,7 @@
 # rancher-github-actions
 
+Installs GitHub Actions runners on Kubernetes.
+
 ## Tasks
 
 - install arc-runner-set

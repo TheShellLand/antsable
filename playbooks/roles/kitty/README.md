@@ -1,5 +1,7 @@
 # kitty
 
+Installs kitty. Makes it the default terminal.
+
 Package: `kitty`
 
 ## Tasks

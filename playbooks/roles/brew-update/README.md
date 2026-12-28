@@ -1,5 +1,7 @@
 # brew-update
 
+Runs `brew update`.
+
 ## Tasks
 
 - {{ BREW }} update

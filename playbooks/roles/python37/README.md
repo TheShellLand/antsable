@@ -1,5 +1,7 @@
 # python37
 
+Installs Python 3.7 and pip.
+
 Package: `python@3.7`
 
 ## Tasks

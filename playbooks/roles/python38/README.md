@@ -1,5 +1,7 @@
 # python38
 
+Installs Python 3.8 and pip.
+
 Package: `python@3.8`
 
 ## Tasks

@@ -1,5 +1,7 @@
 # nmap
 
+Installs nmap.
+
 Package: `nmap`
 
 ## Platforms

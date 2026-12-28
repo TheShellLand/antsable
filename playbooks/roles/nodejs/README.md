@@ -1,5 +1,7 @@
 # nodejs
 
+Installs Node.js.
+
 Package: `nodejs`
 
 ## Platforms

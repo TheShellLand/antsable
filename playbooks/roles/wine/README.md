@@ -1,5 +1,7 @@
 # wine
 
+Installs Wine stable.
+
 Package: `wine-stable`
 
 ## Tasks

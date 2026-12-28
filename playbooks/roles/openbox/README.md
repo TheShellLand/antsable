@@ -1,5 +1,7 @@
 # openbox
 
+Installs Openbox, a window manager.
+
 Package: `openbox`
 
 ## Platforms

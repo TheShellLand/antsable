@@ -1,5 +1,7 @@
 # serverless
 
+Installs the Serverless Framework. Makes a service folder.
+
 ## Tasks
 
 - install serverless

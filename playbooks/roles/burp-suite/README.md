@@ -1,5 +1,7 @@
 # burp-suite
 
+Installs Burp Suite, a web security testing tool.
+
 Package: `burp-suite`
 
 ## Platforms

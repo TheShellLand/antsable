@@ -1,5 +1,7 @@
 # brew-cleanup
 
+Runs `brew cleanup` and `brew doctor`.
+
 ## Tasks
 
 - cleanup

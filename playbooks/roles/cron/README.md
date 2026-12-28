@@ -1,5 +1,7 @@
 # cron
 
+Installs cron.
+
 Package: `crontab`
 
 ## Platforms

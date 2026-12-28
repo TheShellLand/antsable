@@ -1,5 +1,7 @@
 # npm
 
+Installs npm and Node.js.
+
 Package: `npm`
 
 ## Tasks

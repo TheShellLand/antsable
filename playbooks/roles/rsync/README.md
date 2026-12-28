@@ -1,5 +1,7 @@
 # rsync
 
+Installs rsync.
+
 Package: `rsync`
 
 ## Platforms

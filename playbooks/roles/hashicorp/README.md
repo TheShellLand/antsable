@@ -1,5 +1,7 @@
 # hashicorp
 
+Downloads and installs a HashiCorp tool. Defaults to Vault.
+
 Package: `hashicorp-vault`
 
 ## Tasks

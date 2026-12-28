@@ -1,5 +1,7 @@
 # gcc
 
+Installs gcc.
+
 Package: `gcc`
 
 ## Platforms

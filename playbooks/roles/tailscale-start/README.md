@@ -1,5 +1,7 @@
 # tailscale-start
 
+Starts and enables tailscaled.
+
 Package: `tailscale`
 
 ## Tasks

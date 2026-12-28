@@ -1,5 +1,7 @@
 # wireshark
 
+Installs Wireshark.
+
 Package: `wireshark`
 
 ## Platforms

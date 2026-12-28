@@ -1,5 +1,7 @@
 # tar
 
+Installs GNU tar.
+
 Package: `gnu-tar`
 
 ## Platforms

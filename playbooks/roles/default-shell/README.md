@@ -1,5 +1,7 @@
 # default-shell
 
+Placeholder for setting the default shell. The Debian task is commented out.
+
 ## Platforms
 
 - MacOSX

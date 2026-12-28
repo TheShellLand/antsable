@@ -1,5 +1,7 @@
 # tmux
 
+Installs tmux.
+
 Package: `tmux`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # gog
 
+Installs GOG Galaxy.
+
 Package: `gog-galaxy`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # docker
 
+Installs Docker. Tries the official repo first. Lets the user run Docker.
+
 Package: `docker`
 
 ## Tasks

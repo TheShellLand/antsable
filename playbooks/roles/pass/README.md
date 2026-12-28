@@ -1,5 +1,7 @@
 # pass
 
+Installs pass, a password manager.
+
 Package: `pass`
 
 ## Platforms

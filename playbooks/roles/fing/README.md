@@ -1,5 +1,7 @@
 # fing
 
+Installs Fing, a network scanner.
+
 Package: `fing`
 
 ## Platforms

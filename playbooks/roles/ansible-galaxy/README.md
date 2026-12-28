@@ -1,5 +1,7 @@
 # ansible-galaxy
 
+Installs the `ansible.posix` collection.
+
 ## Tasks
 
 - ansible.posix

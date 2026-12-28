@@ -1,5 +1,7 @@
 # iptables-defaults
 
+Applies the default iptables rules for IPv4 and IPv6.
+
 ## Tasks
 
 - configure iptables v4

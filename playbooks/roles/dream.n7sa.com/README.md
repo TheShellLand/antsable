@@ -1,5 +1,7 @@
 # dream.n7sa.com
 
+Sets up dream.n7sa.com. Installs its crontab and rclone config.
+
 ## Tasks
 
 - copy crontab

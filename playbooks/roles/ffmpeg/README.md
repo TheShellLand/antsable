@@ -1,5 +1,7 @@
 # ffmpeg
 
+Installs FFmpeg.
+
 Package: `ffmpeg`
 
 ## Platforms

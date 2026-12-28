@@ -1,5 +1,7 @@
 # openvpn-support
 
+Collects OpenVPN troubleshooting info. Shows NAT rules, IP forwarding and interfaces.
+
 ## Tasks
 
 - support 1

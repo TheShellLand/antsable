@@ -1,5 +1,7 @@
 # netstat
 
+Installs net-tools, which provides netstat.
+
 ## Tasks
 
 - net-tools

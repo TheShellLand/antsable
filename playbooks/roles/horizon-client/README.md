@@ -1,5 +1,7 @@
 # horizon-client
 
+Installs the VMware Horizon client.
+
 ## Tasks
 
 - fix packages

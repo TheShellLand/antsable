@@ -1,5 +1,7 @@
 # zaproxy
 
+Installs OWASP ZAP.
+
 Package: `owasp-zap`
 
 ## Platforms

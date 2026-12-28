@@ -1,5 +1,6 @@
 # get postgresql `\dt+` output
 
+Gets PostgreSQL table sizes.
 
 `\dt+` output:
 

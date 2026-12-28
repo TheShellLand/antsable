@@ -1,5 +1,7 @@
 # sshfs
 
+Installs sshfs.
+
 Package: `sshfs`
 
 ## Platforms

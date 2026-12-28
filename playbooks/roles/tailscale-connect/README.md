@@ -1,5 +1,7 @@
 # tailscale-connect
 
+Connects the host to Tailscale. Can advertise an exit node and routes.
+
 Package: `tailscale`
 
 ## Tasks

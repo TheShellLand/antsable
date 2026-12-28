@@ -1,5 +1,7 @@
 # radare2
 
+Installs radare2. Turns on the Ubuntu Universe repo first.
+
 Package: `radare2`
 
 ## Tasks

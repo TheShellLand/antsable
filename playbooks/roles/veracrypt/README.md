@@ -1,5 +1,7 @@
 # veracrypt
 
+Installs VeraCrypt.
+
 Package: `veracrypt`
 
 ## Platforms

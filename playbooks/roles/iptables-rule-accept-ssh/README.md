@@ -1,5 +1,7 @@
 # iptables-rule-accept-ssh
 
+Adds iptables rules to allow SSH.
+
 ## Tasks
 
 - configure iptables v4

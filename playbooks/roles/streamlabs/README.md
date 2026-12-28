@@ -1,5 +1,7 @@
 # streamlabs
 
+Installs Streamlabs Desktop.
+
 Package: `streamlabs-obs`
 
 ## Platforms

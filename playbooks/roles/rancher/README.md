@@ -1,5 +1,7 @@
 # rancher
 
+Deploys Rancher on a Kubernetes cluster built with RKE.
+
 ## Tasks
 
 - delete ~/.kube

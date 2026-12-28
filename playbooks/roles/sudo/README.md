@@ -1,5 +1,7 @@
 # sudo
 
+Installs sudo.
+
 Package: `"sudo"`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # pycharm
 
+Installs PyCharm.
+
 Package: `pycharm`
 
 ## Tasks

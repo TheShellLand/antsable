@@ -1,5 +1,7 @@
 # macfuse
 
+Installs macFUSE.
+
 Package: `macfuse`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # virtualbox
 
+Installs VirtualBox.
+
 Package: `virtualbox`
 
 ## Platforms

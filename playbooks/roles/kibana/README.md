@@ -1,5 +1,7 @@
 # kibana
 
+Runs Kibana in Docker.
+
 Package: `kibana`
 
 ## Tasks

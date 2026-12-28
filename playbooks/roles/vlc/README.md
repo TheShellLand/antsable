@@ -1,5 +1,7 @@
 # vlc
 
+Installs VLC.
+
 Package: `vlc`
 
 ## Platforms

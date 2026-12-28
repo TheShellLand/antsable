@@ -1,5 +1,7 @@
 # crontab-reboot-firewall
 
+Clones the exo repo. Adds a reboot cron job that starts the OpenVPN nftables firewall.
+
 ## Tasks
 
 - clone exo

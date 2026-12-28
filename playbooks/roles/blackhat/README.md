@@ -1,5 +1,7 @@
 # blackhat
 
+Sets up a security toolkit on macOS. Installs brew, tmux, nmap, wget and more.
+
 ## Platforms
 
 - MacOSX

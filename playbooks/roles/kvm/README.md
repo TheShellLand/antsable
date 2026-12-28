@@ -1,5 +1,7 @@
 # kvm
 
+Installs KVM, libvirt and virt-manager.
+
 ## Tasks
 
 - install

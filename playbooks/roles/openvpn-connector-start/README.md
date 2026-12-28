@@ -1,5 +1,7 @@
 # openvpn-connector-start
 
+Starts the OpenVPN CloudConnexa session.
+
 ## Tasks
 
 - start openvpn3-session@CloudConnexa.service

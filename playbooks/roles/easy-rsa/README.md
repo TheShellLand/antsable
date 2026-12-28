@@ -1,5 +1,7 @@
 # easy-rsa
 
+Installs easy-rsa, a tool for managing a certificate authority.
+
 Package: `easy-rsa`
 
 ## Platforms

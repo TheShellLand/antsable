@@ -1,5 +1,7 @@
 # onedrive
 
+Installs OneDrive.
+
 Package: `onedrive`
 
 ## Platforms

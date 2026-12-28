@@ -1,5 +1,7 @@
 # molten-vk
 
+Installs MoltenVK. It runs Vulkan on macOS.
+
 Package: `molten-vk`
 
 ## Platforms

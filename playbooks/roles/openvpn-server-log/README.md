@@ -1,5 +1,7 @@
 # openvpn-server-log
 
+Shows recent OpenVPN server logs.
+
 ## Tasks
 
 - server logs

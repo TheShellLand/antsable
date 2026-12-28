@@ -1,5 +1,7 @@
 # firewalld
 
+Installs and starts firewalld.
+
 ## Tasks
 
 - install firewalld

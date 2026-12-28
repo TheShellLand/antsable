@@ -1,5 +1,7 @@
 # spice
 
+Installs SPICE guest tools.
+
 ## Platforms
 
 - Debian

@@ -1,5 +1,7 @@
 # curl
 
+Installs curl.
+
 Package: `curl`
 
 ## Tasks

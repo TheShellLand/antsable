@@ -1,5 +1,7 @@
 # python312
 
+Installs Python 3.12 and pip.
+
 Package: `python@3.12`
 
 ## Tasks

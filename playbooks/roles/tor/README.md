@@ -1,5 +1,7 @@
 # tor
 
+Installs Tor.
+
 Package: `tor`
 
 ## Platforms

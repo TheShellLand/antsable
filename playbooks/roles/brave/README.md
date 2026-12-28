@@ -1,5 +1,7 @@
 # brave
 
+Installs the Brave browser.
+
 Package: `brave-browser`
 
 ## Platforms

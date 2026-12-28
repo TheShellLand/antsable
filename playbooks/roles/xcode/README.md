@@ -1,5 +1,7 @@
 # xcode
 
+Installs the Xcode command line tools.
+
 ## Platforms
 
 - MacOSX

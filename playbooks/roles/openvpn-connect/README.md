@@ -1,5 +1,7 @@
 # openvpn-connect
 
+Installs the OpenVPN Connect client.
+
 Package: `openvpn-connect`
 
 ## Platforms

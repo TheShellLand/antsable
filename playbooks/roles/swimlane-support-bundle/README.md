@@ -1,5 +1,7 @@
 # Swimlane 10.x Support Bundles
 
+Collects a Swimlane support bundle.
+
 docs: https://support.swimlane.com/support/solutions/articles/8000108977-how-to-collect-diagnostic-data-for-swimlane-support#Support-Bundle-1
 
 ## Support Bundles

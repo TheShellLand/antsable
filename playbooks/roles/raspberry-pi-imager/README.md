@@ -1,5 +1,7 @@
 # raspberry-pi-imager
 
+Installs Raspberry Pi Imager.
+
 ## Platforms
 
 - Debian

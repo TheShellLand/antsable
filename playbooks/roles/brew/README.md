@@ -1,5 +1,7 @@
 # brew
 
+Installs Homebrew on macOS. Supports Intel and Apple Silicon.
+
 ## Tasks
 
 - {{ansible_facts.processor}} {{ansible_facts.machine}}

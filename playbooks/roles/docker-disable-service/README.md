@@ -1,5 +1,7 @@
 # docker-disable-service
 
+Stops and disables the Docker service.
+
 ## Usage
 
 ```shell

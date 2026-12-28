@@ -1,5 +1,7 @@
 # apt-installer
 
+Helper role. Installs `package` with apt if it is not installed yet.
+
 ## Tasks
 
 - check {{ package }}

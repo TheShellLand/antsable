@@ -1,5 +1,7 @@
 # iptables-rule-accept-vnc
 
+Adds iptables rules to allow VNC.
+
 ## Tasks
 
 - configure iptables v4

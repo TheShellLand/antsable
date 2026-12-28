@@ -1,5 +1,7 @@
 # ssh-docker
 
+Installs SSH, sshfs and ping.
+
 ## Usage
 
 ```shell

@@ -1,5 +1,7 @@
 # kdenlive
 
+Installs Kdenlive, a video editor.
+
 Package: `kdenlive`
 
 ## Platforms

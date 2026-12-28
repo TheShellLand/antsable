@@ -1,5 +1,7 @@
 # hypervisor
 
+Tunes a host to run VMs. Sets bridge sysctls and system limits.
+
 ## Tasks
 
 - Disable iptables Filtering on Bridge Devices - net.bridge.bridge-nf-call-ip6tables

@@ -1,5 +1,7 @@
 # hashcat
 
+Installs hashcat, a password recovery tool.
+
 Package: `hashcat`
 
 ## Platforms

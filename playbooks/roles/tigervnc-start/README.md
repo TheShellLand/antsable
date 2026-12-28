@@ -1,5 +1,7 @@
 # tigervnc-start
 
+Starts the TigerVNC server.
+
 Package: `tigervnc-standalone-server`
 
 ## Tasks

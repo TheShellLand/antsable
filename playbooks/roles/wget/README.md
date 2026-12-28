@@ -1,5 +1,7 @@
 # wget
 
+Installs wget.
+
 Package: `wget`
 
 ## Platforms

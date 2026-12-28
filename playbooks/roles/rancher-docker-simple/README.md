@@ -1,5 +1,7 @@
 # rancher-docker-simple
 
+Runs Rancher in Docker. Deletes old data first.
+
 ## Tasks
 
 - delete data

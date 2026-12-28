@@ -1,5 +1,7 @@
 # xquartz
 
+Installs XQuartz, an X server for macOS.
+
 Package: `xquartz`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # unity
 
+Installs Unity.
+
 Package: `unity`
 
 ## Platforms

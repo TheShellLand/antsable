@@ -1,5 +1,7 @@
 # crontab-daily-reboot
 
+Adds a cron job that reboots the host nightly.
+
 ## Tasks
 
 - reboot nightly

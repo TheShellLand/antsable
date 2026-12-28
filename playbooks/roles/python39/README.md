@@ -1,5 +1,7 @@
 # python39
 
+Installs Python 3.9 and pip.
+
 Package: `python@3.9`
 
 ## Tasks

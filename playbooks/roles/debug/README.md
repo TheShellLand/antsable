@@ -1,5 +1,7 @@
 # debug
 
+Prints the host's Ansible facts. Works on macOS only.
+
 ## Platforms
 
 - MacOSX

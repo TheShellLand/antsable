@@ -1,5 +1,7 @@
 # readyup
 
+Sets up a new machine. Installs packages, agent tools, Playwright and a desktop.
+
 ## Tasks
 
 - Install Missing Packages

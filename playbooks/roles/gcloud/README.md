@@ -1,5 +1,7 @@
 # gcloud
 
+Installs the Google Cloud CLI and kubectl.
+
 ## Tasks
 
 - install gcloud

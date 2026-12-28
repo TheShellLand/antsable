@@ -1,5 +1,7 @@
 # hiddenbar
 
+Installs Hidden Bar. It hides macOS menu bar icons.
+
 Package: `hiddenbar`
 
 ## Platforms

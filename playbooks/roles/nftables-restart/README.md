@@ -1,5 +1,7 @@
 # nftables-restart
 
+Restarts nftables.
+
 ## Tasks
 
 - Restart nftables

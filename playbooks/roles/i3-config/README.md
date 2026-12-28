@@ -1,5 +1,7 @@
 # i3-config
 
+Copies the i3 and i3blocks config files.
+
 ## Tasks
 
 - Ensure i3 directory exists

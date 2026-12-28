@@ -1,5 +1,7 @@
 # parallels
 
+Installs Parallels Desktop.
+
 Package: `parallels`
 
 ## Tasks

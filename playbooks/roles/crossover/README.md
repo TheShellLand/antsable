@@ -1,5 +1,7 @@
 # crossover
 
+Installs CrossOver. Can build clang and wine from source.
+
 Package: `crossover`
 
 ## Tasks

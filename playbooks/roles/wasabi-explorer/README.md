@@ -1,5 +1,7 @@
 # wasabi-explorer
 
+Installs Wasabi Explorer.
+
 Package: `wasabi-explorer`
 
 ## Platforms

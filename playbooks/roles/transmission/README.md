@@ -1,5 +1,7 @@
 # transmission
 
+Installs Transmission, a BitTorrent client.
+
 Package: `transmission`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # docker-login
 
+Logs Docker in to a registry.
+
 ## Tasks
 
 - login

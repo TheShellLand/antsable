@@ -1,5 +1,7 @@
 # i3
 
+Installs i3. Makes it the default window manager.
+
 Package: `i3`
 
 ## Tasks

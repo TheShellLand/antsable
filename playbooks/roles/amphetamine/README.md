@@ -1,5 +1,7 @@
 # amphetamine
 
+Installs Amphetamine from the Mac App Store. It keeps a Mac awake.
+
 ## Platforms
 
 - MacOSX

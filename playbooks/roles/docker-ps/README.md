@@ -1,5 +1,7 @@
 # docker-ps
 
+Lists running Docker containers.
+
 ## Defaults
 
 - `dependencies`: `['defaults']`

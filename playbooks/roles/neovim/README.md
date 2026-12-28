@@ -1,5 +1,7 @@
 # neovim
 
+Installs Neovim.
+
 Package: `neovim`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # iptables-enable-forwarding
 
+Turns on IPv4 and IPv6 forwarding.
+
 ## Tasks
 
 - enable ipv4 ipv6 forwarding

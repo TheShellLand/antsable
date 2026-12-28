@@ -1,5 +1,7 @@
 # nftables-stop
 
+Stops nftables.
+
 ## Tasks
 
 - Disable nftables

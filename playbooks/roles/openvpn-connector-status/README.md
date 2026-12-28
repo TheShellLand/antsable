@@ -1,5 +1,7 @@
 # openvpn-connector-status
 
+Shows the OpenVPN CloudConnexa session status.
+
 ## Tasks
 
 - status openvpn3-session@CloudConnexa.service

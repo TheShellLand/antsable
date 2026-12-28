@@ -1,5 +1,7 @@
 # ollama-agent
 
+Clones the ollama-agent repo. Builds it and adds a cron job.
+
 Package: `ollama`
 
 ## Tasks

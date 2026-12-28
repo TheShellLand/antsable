@@ -1,5 +1,7 @@
 # vim
 
+Installs vim.
+
 Package: `vim`
 
 ## Platforms

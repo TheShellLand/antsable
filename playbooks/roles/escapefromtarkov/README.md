@@ -1,5 +1,7 @@
 # escapefromtarkov
 
+Downloads the Escape from Tarkov launcher. On macOS it also installs Streamlabs Desktop.
+
 Package: `streamlabs-obs`
 
 ## Platforms

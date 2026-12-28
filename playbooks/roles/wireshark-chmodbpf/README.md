@@ -1,5 +1,7 @@
 # wireshark-chmodbpf
 
+Installs ChmodBPF. It lets Wireshark capture without root on macOS.
+
 Package: `wireshark-chmodbpf`
 
 ## Platforms

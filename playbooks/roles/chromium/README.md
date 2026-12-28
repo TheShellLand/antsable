@@ -1,5 +1,7 @@
 # chromium
 
+Installs the Chromium browser.
+
 Package: `chromium-browser`
 
 ## Platforms

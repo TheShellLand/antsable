@@ -1,5 +1,7 @@
 # rancher-docker-old
 
+Older version of `rancher-docker`.
+
 ## Tasks
 
 - Delete {{ RANCHER_SERVER }}_old

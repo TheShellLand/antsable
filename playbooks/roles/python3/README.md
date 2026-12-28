@@ -1,5 +1,7 @@
 # python3
 
+Installs Python 3. Makes it the default `python`.
+
 Package: `python3`
 
 ## Tasks

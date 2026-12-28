@@ -1,5 +1,7 @@
 # openvpn-server-setup
 
+Sets up an OpenVPN server and its certificate authority.
+
 ## Tasks
 
 - RESET

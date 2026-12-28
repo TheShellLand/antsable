@@ -1,5 +1,7 @@
 # pulseaudio
 
+Installs PulseAudio.
+
 Package: `pulseaudio`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # openvpn-server-status
 
+Shows the OpenVPN server status.
+
 ## Tasks
 
 - server status

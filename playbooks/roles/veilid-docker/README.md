@@ -1,5 +1,7 @@
 # veilid-docker
 
+Builds the Veilid node Docker image.
+
 ## Tasks
 
 - Git checkout https://github.com/TheShellLand/veilid-node-docker.git

@@ -1,5 +1,7 @@
 # docker-rm
 
+Removes all Docker containers.
+
 ## Defaults
 
 - `dependencies`: `['defaults']`

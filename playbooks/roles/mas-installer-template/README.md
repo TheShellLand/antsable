@@ -1,5 +1,7 @@
 # mas-installer-template
 
+Template for roles that install from the Mac App Store.
+
 ## Platforms
 
 - MacOSX

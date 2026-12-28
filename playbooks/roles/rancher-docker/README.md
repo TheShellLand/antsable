@@ -1,5 +1,7 @@
 # rancher-docker
 
+Runs Rancher in Docker. Replaces the old container.
+
 ## Tasks
 
 - Delete {{ RANCHER_SERVER }}_old

@@ -1,5 +1,7 @@
 # google-drive
 
+Installs Google Drive.
+
 Package: `google-drive`
 
 ## Platforms

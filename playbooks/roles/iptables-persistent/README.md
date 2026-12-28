@@ -1,5 +1,7 @@
 # iptables-persistent
 
+Installs iptables-persistent. It keeps rules across reboots.
+
 Package: `iptables-persistent`
 
 ## Platforms

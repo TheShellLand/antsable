@@ -1,5 +1,7 @@
 # brew-upgrade
 
+Runs `brew upgrade`.
+
 ## Tasks
 
 - {{ BREW }} upgrade -y

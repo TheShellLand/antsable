@@ -1,5 +1,7 @@
 # TEMPLATE
 
+Starting point for new roles. Copy it and set `package`. Installs that package on each OS.
+
 ## Platforms
 
 - Debian

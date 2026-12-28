@@ -1,5 +1,7 @@
 # utm
 
+Installs UTM, a VM app for macOS.
+
 Package: `utm`
 
 ## Tasks

@@ -1,5 +1,7 @@
 # elasticsearch
 
+Runs Elasticsearch in Docker.
+
 Package: `elasticsearch`
 
 ## Tasks

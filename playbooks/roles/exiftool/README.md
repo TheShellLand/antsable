@@ -1,5 +1,7 @@
 # exiftool
 
+Installs ExifTool. It reads and writes file metadata.
+
 Package: `exiftool`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # iptables-flush
 
+Flushes all iptables rules. Sets policies to ACCEPT first to avoid lockout.
+
 ## Tasks
 
 - flush iptables v4

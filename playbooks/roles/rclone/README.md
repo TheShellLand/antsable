@@ -1,5 +1,7 @@
 # rclone
 
+Installs rclone.
+
 Package: `rclone`
 
 ## Platforms

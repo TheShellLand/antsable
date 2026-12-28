@@ -1,5 +1,7 @@
 # localsend
 
+Installs LocalSend. It shares files over the local network.
+
 Package: `localsend`
 
 ## Platforms

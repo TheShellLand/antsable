@@ -1,5 +1,7 @@
 # default-create-user
 
+Creates the default user. Fetches its SSH keys.
+
 ## Tasks
 
 - create default user

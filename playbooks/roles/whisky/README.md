@@ -1,5 +1,7 @@
 # whisky
 
+Installs Whisky. It runs Windows apps on macOS.
+
 Package: `whisky`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # vscode
 
+Installs Visual Studio Code.
+
 Package: `visual-studio-code`
 
 ## Platforms

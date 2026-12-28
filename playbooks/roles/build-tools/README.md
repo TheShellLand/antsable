@@ -1,5 +1,7 @@
 # build-tools
 
+Installs build tools such as gcc.
+
 Package: `gcc`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # devops
 
+Installs basic DevOps tools. Includes git, tmux, vim, nmap, rsync, wget and curl.
+
 ## Usage
 
 ```shell

@@ -1,5 +1,7 @@
 # firewalld-start
 
+Starts firewalld.
+
 ## Tasks
 
 - Start firewalld

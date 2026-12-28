@@ -1,5 +1,7 @@
 # tigervnc
 
+Sets up TigerVNC. Makes the VNC password file.
+
 ## Tasks
 
 - Ensure .vnc directory exists

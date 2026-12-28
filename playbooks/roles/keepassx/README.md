@@ -1,5 +1,7 @@
 # keepassx
 
+Installs KeePassX, a password manager.
+
 Package: `keepassx`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # snap
 
+Enables snapd. Keeps only two old versions of each snap.
+
 ## Tasks
 
 - enable snapd service

@@ -1,5 +1,7 @@
 # blender
 
+Installs Blender, a 3D creation suite.
+
 Package: `blender`
 
 ## Platforms

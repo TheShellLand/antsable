@@ -1,5 +1,7 @@
 # rancher-ha
 
+Deploys Rancher in high availability mode with RKE.
+
 ## Tasks
 
 - rke - Create yaml with external TLS

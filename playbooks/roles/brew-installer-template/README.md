@@ -1,5 +1,7 @@
 # brew-installer-template
 
+Template for roles that install with Homebrew.
+
 ## Platforms
 
 - Debian

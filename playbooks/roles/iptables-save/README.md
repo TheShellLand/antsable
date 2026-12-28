@@ -1,5 +1,7 @@
 # iptables-save
 
+Saves the current iptables rules to disk.
+
 ## Tasks
 
 - save iptables v4

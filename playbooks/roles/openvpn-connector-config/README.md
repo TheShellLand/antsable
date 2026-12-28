@@ -1,5 +1,7 @@
 # openvpn-connector-config
 
+Clones antsable. Adds a cron job that applies OpenVPN iptables rules.
+
 ## Tasks
 
 - clone antsable

@@ -1,5 +1,7 @@
 # openvpn-connector-install
 
+Installs the OpenVPN CloudConnexa connector. Then reboots.
+
 ## Tasks
 
 - delete sessions

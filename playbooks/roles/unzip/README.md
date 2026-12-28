@@ -1,5 +1,7 @@
 # unzip
 
+Installs unzip.
+
 Package: `unzip`
 
 ## Tasks

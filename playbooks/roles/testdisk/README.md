@@ -1,5 +1,7 @@
 # testdisk
 
+Placeholder for TestDisk. No package is set yet.
+
 ## Platforms
 
 - Debian

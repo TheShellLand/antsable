@@ -1,5 +1,7 @@
 # s3fs
 
+Installs s3fs. It mounts S3 buckets.
+
 Package: `s3fs`
 
 ## Platforms

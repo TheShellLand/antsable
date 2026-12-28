@@ -1,5 +1,7 @@
 # openfaas
 
+Deploys OpenFaaS on Kubernetes. Uses k3s or k3d and arkade.
+
 ## Tasks
 
 - k3s - copy k3s kube config

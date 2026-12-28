@@ -1,5 +1,7 @@
 # mac-installer
 
+Helper role. Installs a macOS app from a dmg, pkg or zip.
+
 ## Tasks
 
 - dmg

@@ -1,5 +1,7 @@
 # windows-fonts
 
+Placeholder for Microsoft fonts. Most tasks are commented out.
+
 Package: `microsoft-office`
 
 ## Platforms

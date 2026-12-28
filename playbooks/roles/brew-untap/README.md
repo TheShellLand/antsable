@@ -1,5 +1,7 @@
 # brew-untap
 
+Untaps all Homebrew taps. Then uninstalls Homebrew.
+
 ## Tasks
 
 - {{ BREW }} tap | xargs {{ BREW }} untap -v

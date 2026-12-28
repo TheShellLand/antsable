@@ -1,5 +1,7 @@
 # pi-agent
 
+Clones pi-agent from GitHub. Installs it and copies its model config.
+
 ## Tasks
 
 - clone https://github.com/TheShellLand/pi-agent.git

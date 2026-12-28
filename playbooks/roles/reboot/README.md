@@ -1,5 +1,7 @@
 # reboot
 
+Reboots the host. Waits for it to come back.
+
 ## Usage
 
 ```shell

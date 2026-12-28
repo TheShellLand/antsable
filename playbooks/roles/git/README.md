@@ -1,5 +1,7 @@
 # git
 
+Installs git.
+
 Package: `git`
 
 ## Platforms

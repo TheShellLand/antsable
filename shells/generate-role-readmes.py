@@ -103,7 +103,7 @@ def playbooks_using(repo, role):
 
 
 def render(repo, role, f):
-    out = [f"# {role}", ""]
+    out = [f"# {role}", "", "TODO: Add a short description. Use short sentences.", ""]
     if f["package"]: out += [f"Package: `{f['package']}`", ""]
     if f["tasks"]: out += ["## Tasks", ""] + [f"- {t}" for t in f["tasks"]] + [""]
     if f["platforms"]: out += ["## Platforms", ""] + [f"- {p}" for p in f["platforms"]] + [""]

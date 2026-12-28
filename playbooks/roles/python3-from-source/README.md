@@ -1,5 +1,7 @@
 # python3-from-source
 
+Builds Python 3 from source.
+
 Package: `v3.12.5`
 
 ## Tasks

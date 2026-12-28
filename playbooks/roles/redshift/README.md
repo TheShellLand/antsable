@@ -1,5 +1,7 @@
 # redshift
 
+Installs Redshift. Sets the screen color temperature.
+
 Package: `redshift`
 
 ## Tasks

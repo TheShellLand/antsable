@@ -1,5 +1,7 @@
 # docker-status
 
+Shows the state of the Docker service.
+
 ## Tasks
 
 - ActiveState

@@ -1,5 +1,7 @@
 # nemo
 
+Installs Nemo, a file manager.
+
 Package: `nemo`
 
 ## Tasks

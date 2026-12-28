@@ -1,5 +1,7 @@
 # git-lfs
 
+Installs Git LFS.
+
 Package: `git-lfs`
 
 ## Platforms

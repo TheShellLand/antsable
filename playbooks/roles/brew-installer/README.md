@@ -1,5 +1,7 @@
 # brew-installer
 
+Helper role. Installs `package` with Homebrew, as a cask or a formula.
+
 ## Tasks
 
 - {{ BREW }} tap {{ BREW_TAP }}

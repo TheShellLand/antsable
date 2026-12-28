@@ -1,5 +1,7 @@
 # amazon-workspace
 
+Installs the Amazon WorkSpaces client on macOS. On Linux it only installs `wget`.
+
 Package: `wget`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # htop
 
+Installs htop.
+
 Package: `htop`
 
 ## Platforms

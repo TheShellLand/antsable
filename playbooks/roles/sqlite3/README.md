@@ -1,5 +1,7 @@
 # sqlite3
 
+Installs SQLite.
+
 Package: `sqlite3`
 
 ## Platforms

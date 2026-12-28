@@ -1,5 +1,7 @@
 # autocutsel
 
+Installs autocutsel. It syncs the X clipboard and cut buffer.
+
 Package: `autocutsel`
 
 ## Platforms

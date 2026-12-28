@@ -1,5 +1,7 @@
 # minikube
 
+Installs minikube and kubectl.
+
 ## Tasks
 
 - install

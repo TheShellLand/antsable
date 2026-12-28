@@ -1,5 +1,7 @@
 # openvpn
 
+Installs OpenVPN.
+
 Package: `openvpn`
 
 ## Platforms

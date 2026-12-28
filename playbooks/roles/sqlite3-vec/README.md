@@ -1,5 +1,7 @@
 # sqlite3-vec
 
+Installs SQLite and sqlite-vec.
+
 Package: `sqlite3`
 
 ## Tasks

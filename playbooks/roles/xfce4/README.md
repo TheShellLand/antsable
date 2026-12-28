@@ -1,5 +1,7 @@
 # xfce4
 
+Installs Xfce. Copies a VNC xstartup file.
+
 ## Tasks
 
 - copy xstartup

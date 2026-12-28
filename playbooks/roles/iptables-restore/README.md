@@ -1,5 +1,7 @@
 # iptables-restore
 
+Tests and restores saved iptables rules.
+
 ## Tasks
 
 - restore iptables v4

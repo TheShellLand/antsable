@@ -1,5 +1,7 @@
 # devops-tools
 
+Installs vim and tmux.
+
 ## Tasks
 
 - install tools

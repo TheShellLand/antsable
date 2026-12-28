@@ -1,5 +1,7 @@
 # x11
 
+Installs X11 libraries.
+
 Package: `libx11`
 
 ## Platforms

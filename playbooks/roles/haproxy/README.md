@@ -1,5 +1,7 @@
 # haproxy
 
+Installs HAProxy. Copies its config and starts it.
+
 ## Tasks
 
 - install haproxy

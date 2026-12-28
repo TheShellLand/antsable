@@ -1,5 +1,7 @@
 # mas
 
+Installs mas, the Mac App Store CLI.
+
 Package: `mas`
 
 ## Platforms

@@ -1,5 +1,7 @@
 # ping
 
+Installs ping.
+
 Package: `iputils-ping`
 
 ## Platforms

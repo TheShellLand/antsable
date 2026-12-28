@@ -1,5 +1,7 @@
 # openvpn-connector-restart
 
+Restarts the OpenVPN CloudConnexa session.
+
 ## Tasks
 
 - restart openvpn3-session@CloudConnexa.service

@@ -1,5 +1,7 @@
 # macchanger
 
+Installs macchanger. It changes MAC addresses.
+
 Package: `macchanger`
 
 ## Platforms

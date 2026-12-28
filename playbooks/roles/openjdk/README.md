@@ -1,5 +1,7 @@
 # openjdk
 
+Downloads and installs OpenJDK.
+
 Package: `openjdk`
 
 ## Tasks

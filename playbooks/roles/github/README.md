@@ -1,5 +1,7 @@
 # github
 
+Installs GitHub Desktop.
+
 Package: `github`
 
 ## Platforms

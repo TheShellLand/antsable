@@ -1,5 +1,7 @@
 # default-dns-servers
 
+Sets the host's DNS servers. Restarts systemd-resolved.
+
 ## Tasks
 
 - Copy a single file from local to remote

@@ -1,5 +1,7 @@
 # gimp
 
+Installs GIMP, an image editor.
+
 Package: `gimp`
 
 ## Platforms

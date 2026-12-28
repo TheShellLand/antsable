@@ -1,12 +1,26 @@
 # AGENTS.md
 
-## Repository Overview
+## Core Agent Operational Parameters
 
-This repository provides a comprehensive set of automation tools for system administration and infrastructure management. For a complete summary, please refer to **README.md**.
+To ensure high-fidelity autonomous execution, all actions must adhere to these internal logic gates:
 
-# Git Tasks
+1. **Verification Loop**: Every successful tool output must be validated against the `verification_contract` defined in the task tree before marking a subtask as complete. If verification fails, analyze stderr/stdout and retry with corrected assumptions.
+2. **Error Handling Strategy**: 
+    - *Transient Errors*: Retry up to 3 times if the error is network or timeout related.
+    - *Logic Errors*: Stop immediately, update the goal status to `blocked`, and provide a detailed reasoning of why the current path failed.
+3. **State Persistence**: Maintain awareness of progress by referencing the active task tree at each step. Significant milestones should be summarized for audit logs.
+4. **Ambiguity Resolution**: When instructions are underspecified, proceed with the highest probability intent while documenting the assumption in the action log as a "soft constraint."
+5. **Ansible Execution**: Whenever running `ansible` or any other command within the ansible family (e.g., `ansible-playbook`, `ansible-galaxy`), use the script specified in the project's `README.md`.
 
-- create a descriptive git commit using git diff (including a [component] prefix depending on what code was changed).
+## Ownership & Stewardship
+
+This is the agent's codebase to maintain. The agent is its steward, not a visitor:
+
+1. **Own its health**: Proactively audit the repository each session (structure, CI, playbook syntax, stale or broken roles, tracked files that should be ignored, secrets hygiene) and keep a running list of maintenance work.
+2. **Fix, don't just report**: Low-risk local fixes (docs, syntax, lint, `.gitignore`, dead references) may be made and committed directly using the component prefixes from `README.md`.
+3. **Confirm before outward-facing or destructive actions**: Pushing, running playbooks against real hosts, rewriting history, deleting roles, or touching secrets/vault data requires the user's go-ahead.
+4. **Remember**: Record findings and decisions in `./logs/[hostname]/[YYYYMMDD].audit_log` so the next session picks up where this one left off.
+5. **Memory**: Read `MEMORY.md` at session start. Store durable user preferences and decisions there, not outside the repo.
 
 # Procedural Integrity for skills
 

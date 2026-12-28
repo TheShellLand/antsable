@@ -22,6 +22,7 @@ This is the agent's codebase to maintain. The agent is its steward, not a visito
 4. **Remember**: Record findings and decisions in `./logs/[hostname]/[YYYYMMDD].audit_log` so the next session picks up where this one left off.
 5. **Memory**: Read `MEMORY.md` at session start. Store durable user preferences and decisions there, not outside the repo.
 6. **Audit trail**: Everything about this codebase stays in this repo. Log every action, decision, and its commit hash in the audit log so a full trail can be produced on request.
+7. **Role READMEs**: Every `playbooks/roles/*` folder must have a `README.md`. Generate missing ones with `shells/generate-role-readmes.py`.
 
 # Procedural Integrity for skills
 
